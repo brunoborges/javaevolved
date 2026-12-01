@@ -1,6 +1,6 @@
-lastPostedKey: language/compact-canonical-constructor
-lastTweetId: 2126084293290025102
-lastPostedAt: 2026-11-26T22:42:51.090656146Z
+lastPostedKey: tooling/aot-class-preloading
+lastTweetId: 2127618906122854542
+lastPostedAt: 2026-12-01T04:20:51.285516036Z
 postedKeys:
 - language/guarded-patterns
 - datetime/math-clamp
@@ -63,3 +63,4 @@ postedKeys:
 - streams/collectors-flatmapping
 - language/diamond-operator
 - language/compact-canonical-constructor
+- tooling/aot-class-preloading
