@@ -1,6 +1,6 @@
-lastPostedKey: tooling/aot-class-preloading
-lastTweetId: 2127618906122854542
-lastPostedAt: 2026-12-01T04:20:51.285516036Z
+lastPostedKey: io/deserialization-filters
+lastTweetId: 2128767831915524432
+lastPostedAt: 2026-12-04T08:26:16.563000122Z
 postedKeys:
 - language/guarded-patterns
 - datetime/math-clamp
@@ -64,3 +64,4 @@ postedKeys:
 - language/diamond-operator
 - language/compact-canonical-constructor
 - tooling/aot-class-preloading
+- io/deserialization-filters

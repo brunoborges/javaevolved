@@ -1,4 +1,3 @@
-io/deserialization-filters
 enterprise/spring-xml-config-vs-annotations
 security/key-derivation-functions
 concurrency/virtual-threads
