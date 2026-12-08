@@ -1,6 +1,6 @@
-lastPostedKey: io/deserialization-filters
-lastTweetId: 2128767831915524432
-lastPostedAt: 2026-12-04T08:26:16.563000122Z
+lastPostedKey: enterprise/spring-xml-config-vs-annotations
+lastTweetId: 2130139428840759573
+lastPostedAt: 2026-12-08T03:16:30.728527596Z
 postedKeys:
 - language/guarded-patterns
 - datetime/math-clamp
@@ -65,3 +65,4 @@ postedKeys:
 - language/compact-canonical-constructor
 - tooling/aot-class-preloading
 - io/deserialization-filters
+- enterprise/spring-xml-config-vs-annotations
