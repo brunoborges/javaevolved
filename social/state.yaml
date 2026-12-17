@@ -1,6 +1,6 @@
-lastPostedKey: security/key-derivation-functions
-lastTweetId: 2132794117079847396
-lastPostedAt: 2026-12-15T11:05:17.753610243Z
+lastPostedKey: concurrency/virtual-threads
+lastTweetId: 2133634929741238732
+lastPostedAt: 2026-12-17T18:46:23.107487544Z
 postedKeys:
 - language/guarded-patterns
 - datetime/math-clamp
@@ -67,3 +67,4 @@ postedKeys:
 - io/deserialization-filters
 - enterprise/spring-xml-config-vs-annotations
 - security/key-derivation-functions
+- concurrency/virtual-threads

@@ -1,4 +1,3 @@
-concurrency/virtual-threads
 collections/immutable-list-creation
 enterprise/jsf-managed-bean-vs-cdi-named
 errors/multi-catch
