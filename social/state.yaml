@@ -1,6 +1,6 @@
-lastPostedKey: collections/immutable-list-creation
-lastTweetId: 2135131815983645123
-lastPostedAt: 2026-12-21T21:54:28.614074919Z
+lastPostedKey: enterprise/jsf-managed-bean-vs-cdi-named
+lastTweetId: 2136186179657888232
+lastPostedAt: 2026-12-24T19:44:08.472431503Z
 postedKeys:
 - language/guarded-patterns
 - datetime/math-clamp
@@ -69,3 +69,4 @@ postedKeys:
 - security/key-derivation-functions
 - concurrency/virtual-threads
 - collections/immutable-list-creation
+- enterprise/jsf-managed-bean-vs-cdi-named
