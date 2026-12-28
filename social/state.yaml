@@ -1,6 +1,6 @@
-lastPostedKey: enterprise/jsf-managed-bean-vs-cdi-named
-lastTweetId: 2136186179657888232
-lastPostedAt: 2026-12-24T19:44:08.472431503Z
+lastPostedKey: errors/multi-catch
+lastTweetId: 2137694020365095195
+lastPostedAt: 2026-12-28T23:35:45.710623232Z
 postedKeys:
 - language/guarded-patterns
 - datetime/math-clamp
@@ -70,3 +70,4 @@ postedKeys:
 - concurrency/virtual-threads
 - collections/immutable-list-creation
 - enterprise/jsf-managed-bean-vs-cdi-named
+- errors/multi-catch

@@ -1,4 +1,3 @@
-errors/multi-catch
 io/try-with-resources-effectively-final
 concurrency/lock-free-lazy-init
 collections/stream-toarray-typed
