@@ -1,6 +1,6 @@
-lastPostedKey: errors/multi-catch
-lastTweetId: 2137694020365095195
-lastPostedAt: 2026-12-28T23:35:45.710623232Z
+lastPostedKey: io/try-with-resources-effectively-final
+lastTweetId: 2138738188193796391
+lastPostedAt: 2026-12-31T20:44:54.722955005Z
 postedKeys:
 - language/guarded-patterns
 - datetime/math-clamp
@@ -71,3 +71,4 @@ postedKeys:
 - collections/immutable-list-creation
 - enterprise/jsf-managed-bean-vs-cdi-named
 - errors/multi-catch
+- io/try-with-resources-effectively-final
